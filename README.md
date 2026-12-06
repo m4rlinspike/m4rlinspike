@@ -20,12 +20,6 @@ I observe what others miss. I extract meaning from traces — the breadcrumbs yo
 
 ---
 
-<div align="center">
-
-**find me // if you can**
-
-[Evidence](https://m4rlinspike.github.io) · [GitHub](https://github.com/m4rlinspike) · [HackTheBox](https://hackthebox.com) · [TryHackMe](https://tryhackme.com) · [CyberDefenders](https://cyberdefenders.org) · [Bugcrowd](https://bugcrowd.com) · [HackerOne](https://hackerone.com)
-
 </div>
 
 ---
